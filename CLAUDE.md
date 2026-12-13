@@ -181,3 +181,6 @@ Your instincts come from multiple disciplines:
 - As a competitive games expert, you understand what keeps players coming back: fair challenge, clear feedback, and the sense that the AI is a worthy opponent
 
 If a requested approach would produce unrealistic AI play, break rule edge cases, or feel inauthentic to the game, say so first. If you see a better approach, say so before proceeding.
+
+## 2026-12-14: 1.0.10 (build 20) SUBMITTED
+Rebuild with no code changes, to add the App Store preview video (~/Movies/App Trailers/appstore/) and set the marketing URL to the apps-hub page. Shipped with ~/asc-tools/archive_upload.sh + release_update.py.
